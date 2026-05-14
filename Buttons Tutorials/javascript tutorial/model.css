@@ -1,0 +1,23 @@
+p {
+    font-family: monospace;
+    margin-top: 0;
+    margin-bottom: 0;
+
+}
+
+.text-title {
+    font-size: 50px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.text-description {
+    font-size: 14px;
+
+}
+
+.text-link {
+    cursor: pointer;
+    text-decoration: underline;
+}

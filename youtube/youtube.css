@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap')
+p {
+
+}        
+.search-bar {
+    
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+
+}
+.container {
+
+}
+.thumbnails {
+    width: 300px;
+
+
+}
+.text-wrapper {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+
+}
+.profile-image {
+    
+
+}
+.image-profile {
+    width: 40px;
+    margin-top: 0;
+    border-radius: 40px;
+
+}
+.profile-text {
+
+}
+.video-title {
+    width: 240px;
+    margin-top: 0;
+
+}
+.video-auto {
+
+}
+.video-stat {
+
+}
